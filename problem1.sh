@@ -11,3 +11,4 @@ touch mydir/subdir2/file2.txt
 
 tree mydir
 
+tar -cvf mydir.tar mydir
